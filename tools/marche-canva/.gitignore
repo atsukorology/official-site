@@ -1,0 +1,6 @@
+output/
+*.local.json
+*.local.tmp
+__pycache__/
+*.lock
+.env
