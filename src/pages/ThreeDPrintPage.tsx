@@ -9,6 +9,7 @@ import {
 } from 'framer-motion';
 
 import workLamp from '../assets/works/1784533866566.png';
+import workZodiacLamp from '../assets/works/zodiac-lamp.webp';
 import workClockStyled from '../assets/works/1784533754832.png';
 import workClockDay from '../assets/works/20251211_115913.jpg';
 import workCelestialKeys from '../assets/works/1784421556785.png';
@@ -99,6 +100,8 @@ const WORKS: Work[] = [
         span: 'tall',
     },
 ];
+
+const SHOP_INSTAGRAM = 'https://www.instagram.com/the_sheep_company/';
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -432,6 +435,28 @@ function ThreeDPrintPage() {
                         Original objects shaped layer by layer — clocks, charms,
                         and quiet tools for everyday ritual.
                     </motion.p>
+                    <div className="mt-8">
+                        <a
+                            href={SHOP_INSTAGRAM}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex min-h-[72px] w-full max-w-sm items-center gap-3 rounded-xl bg-[#852b52] px-4 py-3.5 text-white shadow-md transition-colors hover:bg-[#6b2141] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#852b52] sm:px-5"
+                        >
+                            <svg aria-hidden="true" className="h-6 w-6 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <path d="M17.5 6.5h.01" />
+                            </svg>
+                            <span className="min-w-0">
+                                <span className="block text-base font-bold">Instagramで注文・お問い合わせ</span>
+                                <span className="mt-0.5 block text-sm text-white/90">@the_sheep_company</span>
+                            </span>
+                            <span aria-hidden="true" className="ml-auto shrink-0 text-xl">↗</span>
+                        </a>
+                        <p className="mt-3 text-sm leading-relaxed text-neutral-600">
+                            ご注文・ご質問はDMでどうぞ。
+                        </p>
+                    </div>
                 </div>
 
                 <motion.div
@@ -461,6 +486,30 @@ function ThreeDPrintPage() {
                         </p>
                     </motion.div>
                 </motion.div>
+            </section>
+
+            <section aria-labelledby="zodiac-lamp-title" className="px-6 pb-20 md:px-12 md:pb-24 lg:px-16">
+                <article className="mx-auto grid max-w-6xl overflow-hidden rounded-2xl border border-neutral-200 bg-neutral-50 md:grid-cols-2">
+                    <img
+                        src={workZodiacLamp}
+                        alt="山並みと星座が灯る12星座ランプ"
+                        width={1080}
+                        height={1080}
+                        loading="lazy"
+                        className="block aspect-square w-full bg-neutral-100 object-cover md:h-full md:max-h-[34rem]"
+                    />
+                    <div className="flex flex-col justify-center px-7 py-9 md:px-12">
+                        <p className="font-['Montserrat'] text-[11px] font-medium uppercase tracking-[0.3em] text-neutral-500">
+                            Zodiac Collection
+                        </p>
+                        <h2 id="zodiac-lamp-title" className="mt-3 text-3xl font-semibold leading-tight tracking-tight">
+                            12星座ランプ
+                        </h2>
+                        <p className="mt-4 text-base leading-relaxed text-neutral-600">
+                            山並みに浮かぶ12星座の灯り
+                        </p>
+                    </div>
+                </article>
             </section>
 
             {/* Gallery */}
