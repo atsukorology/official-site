@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
+import { getMapLocation } from '../lib/mapLocation';
 import {
     MarcheEvent,
     addDays,
@@ -104,6 +105,7 @@ const EventItem: React.FC<{ event: MarcheEvent }> = ({ event }) => {
     const [, m, d] = event.startDate.split('-').map(Number);
     const weekday = weekdayOf(event.startDate);
     const isMultiDay = event.endDate !== event.startDate;
+    const mapLocation = getMapLocation(event.location);
 
     return (
         <motion.li
@@ -133,15 +135,15 @@ const EventItem: React.FC<{ event: MarcheEvent }> = ({ event }) => {
                         {event.timeLabel}
                     </p>
                 )}
-                {event.location && (
+                {mapLocation && (
                     <a
-                        href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(event.location)}`}
+                        href={mapLocation.href}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-start gap-1.5 text-xs md:text-sm text-slate-400 transition-colors hover:text-blue-200"
                     >
                         <PinIcon />
-                        <span className="underline decoration-slate-600 underline-offset-4">{event.location}</span>
+                        <span className="min-w-0 [overflow-wrap:anywhere] underline decoration-slate-600 underline-offset-4">{mapLocation.label}</span>
                     </a>
                 )}
                 {event.description && (
