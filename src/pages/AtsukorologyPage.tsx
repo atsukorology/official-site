@@ -99,14 +99,14 @@ function AtsukorologyPage() {
                                 </h2>
                                 <div className="text-sm md:text-lg leading-loose tracking-wide text-slate-300 space-y-5 md:space-y-6">
                                     <p>
-                                        遠慮を手放して、
+                                        遠慮を手放して、自分の人生を自分で動かせるようになれば、
                                         <br />
-                                        自分の人生を自分で動かせるようになれば、人生はもっと自由に、もっとおもしろくなります
+                                        人生はもっと自由に、もっとおもしろくなります。
                                     </p>
                                     <p>
                                         遠慮して、我慢して、いい人でいて、無難に生きる。
                                         <br />
-                                        <span className="text-base md:text-xl text-white">それだけが人生ではありません。</span>
+                                        それだけが人生ではありません。
                                     </p>
                                 </div>
                             </div>
@@ -127,7 +127,7 @@ function AtsukorologyPage() {
 
                         <FadeInSection>
                             <div className="max-w-3xl mx-auto mt-12 md:mt-16 text-center space-y-5 text-sm md:text-lg leading-loose tracking-wide text-slate-300">
-                                <p>どんな自分も受け入れ、そんな自分はどう行動したらよいのかを考え、智慧に変える</p>
+                                <p>どんな自分も受け入れ、そんな自分はどう行動したらよいのかを考え、智慧に変える。</p>
                                 <p>ずるく、あざとく、賢く。</p>
                                 <p className="text-lg md:text-2xl text-white">人生を、もっと自由に、もっとおもしろく。</p>
                                 <p>自分の欲望・才能・癖・人との関わり方を知って、人生をうまく動かすための智慧として、私のセッションをご活用ください☆</p>
