@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/official-site/static/css/main.d56f1cf5.css",
-    "main.js": "/official-site/static/js/main.c4628e00.js",
-    "static/js/206.2fad6b56.chunk.js": "/official-site/static/js/206.2fad6b56.chunk.js",
+    "main.css": "/official-site/static/css/main.86e13069.css",
+    "main.js": "/official-site/static/js/main.264cc032.js",
+    "static/js/453.e549112a.chunk.js": "/official-site/static/js/453.e549112a.chunk.js",
     "static/media/atsuko-trim.png": "/official-site/static/media/atsuko-trim.05548436cf83cf4fc45c.png",
-    "static/media/title-background.png": "/official-site/static/media/title-background.144835b1aa0563940ac4.png",
+    "static/media/atsukorology-hero-20261221.png": "/official-site/static/media/atsukorology-hero-20261221.89afe1c64d80383dd467.png",
     "static/media/20251211_115913.jpg": "/official-site/static/media/20251211_115913.f48ce11b912ec65445b1.jpg",
     "static/media/7132CA6A-472F-4A42-826A-59C04BA4C380_L0_001-2026_7_18 15_41_54.png": "/official-site/static/media/7132CA6A-472F-4A42-826A-59C04BA4C380_L0_001-2026_7_18 15_41_54.a9d05e182880149ba143.png",
     "static/media/1784533754832.png": "/official-site/static/media/1784533754832.e7a62939b64ba53a9602.png",
@@ -17,10 +17,13 @@
     "static/media/zodiac-lamp.webp": "/official-site/static/media/zodiac-lamp.80f2f3dc1fdb2f53b366.webp",
     "static/media/Image_20260719_093712_342.webp": "/official-site/static/media/Image_20260719_093712_342.8bbcc062072362e9bddd.webp",
     "static/media/brand-icon.svg": "/official-site/static/media/brand-icon.60c99dfe6f7bb026c9fda4350c104098.svg",
-    "index.html": "/official-site/index.html"
+    "index.html": "/official-site/index.html",
+    "main.86e13069.css.map": "/official-site/static/css/main.86e13069.css.map",
+    "main.264cc032.js.map": "/official-site/static/js/main.264cc032.js.map",
+    "453.e549112a.chunk.js.map": "/official-site/static/js/453.e549112a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.d56f1cf5.css",
-    "static/js/main.c4628e00.js"
+    "static/css/main.86e13069.css",
+    "static/js/main.264cc032.js"
   ]
 }
