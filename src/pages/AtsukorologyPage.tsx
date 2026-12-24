@@ -90,6 +90,19 @@ function AtsukorologyPage() {
             <div className="flex justify-center relative z-10 -mt-20 bg-gradient-to-b from-transparent to-slate-950 pt-32 pb-20">
                 <div className="max-w-6xl w-full px-6">
 
+                    <section aria-label="人生の秘書からのメッセージ" className="font-noto font-light max-w-4xl mx-auto text-center mb-16 md:mb-24">
+                        <FadeInSection>
+                            <div className="space-y-5 md:space-y-6 leading-loose tracking-wide">
+                                <p className="text-lg md:text-2xl text-white leading-relaxed">
+                                    あなたに専属の秘書がいて、人生をサポートしてくれたら心強いと思いませんか？
+                                </p>
+                                <p className="text-sm md:text-lg text-slate-300">
+                                    人生の秘書☆Atsukoは、西洋占星術とタロットをベースに、あなたの人生をサポートいたします。
+                                </p>
+                            </div>
+                        </FadeInSection>
+                    </section>
+
                     <section aria-labelledby="philosophy-heading" className="font-noto font-light">
                         <FadeInSection>
                             <div className="max-w-4xl mx-auto text-center mb-12 md:mb-16">
