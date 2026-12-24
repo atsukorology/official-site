@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/official-site/static/css/main.86e13069.css",
-    "main.js": "/official-site/static/js/main.d93710ad.js",
+    "main.css": "/official-site/static/css/main.56b8eb9b.css",
+    "main.js": "/official-site/static/js/main.501108bd.js",
     "static/js/453.e549112a.chunk.js": "/official-site/static/js/453.e549112a.chunk.js",
     "static/media/atsuko-trim.png": "/official-site/static/media/atsuko-trim.05548436cf83cf4fc45c.png",
     "static/media/atsukorology-hero-20261221.png": "/official-site/static/media/atsukorology-hero-20261221.89afe1c64d80383dd467.png",
@@ -18,12 +18,12 @@
     "static/media/Image_20260719_093712_342.webp": "/official-site/static/media/Image_20260719_093712_342.8bbcc062072362e9bddd.webp",
     "static/media/brand-icon.svg": "/official-site/static/media/brand-icon.60c99dfe6f7bb026c9fda4350c104098.svg",
     "index.html": "/official-site/index.html",
-    "main.86e13069.css.map": "/official-site/static/css/main.86e13069.css.map",
-    "main.d93710ad.js.map": "/official-site/static/js/main.d93710ad.js.map",
+    "main.56b8eb9b.css.map": "/official-site/static/css/main.56b8eb9b.css.map",
+    "main.501108bd.js.map": "/official-site/static/js/main.501108bd.js.map",
     "453.e549112a.chunk.js.map": "/official-site/static/js/453.e549112a.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.86e13069.css",
-    "static/js/main.d93710ad.js"
+    "static/css/main.56b8eb9b.css",
+    "static/js/main.501108bd.js"
   ]
 }
