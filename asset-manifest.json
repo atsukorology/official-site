@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/official-site/static/css/main.59b8bfc2.css",
-    "main.js": "/official-site/static/js/main.ebf5eb5f.js",
+    "main.js": "/official-site/static/js/main.45b89610.js",
     "static/js/453.e549112a.chunk.js": "/official-site/static/js/453.e549112a.chunk.js",
     "static/media/atsuko-trim.png": "/official-site/static/media/atsuko-trim.05548436cf83cf4fc45c.png",
     "static/media/atsukorology-hero-20261221.png": "/official-site/static/media/atsukorology-hero-20261221.89afe1c64d80383dd467.png",
@@ -16,14 +16,14 @@
     "static/media/1087E569-FD73-47C7-ADB4-17997691FC95_L0_001-2026_7_18 14_16_05.jpg": "/official-site/static/media/1087E569-FD73-47C7-ADB4-17997691FC95_L0_001-2026_7_18 14_16_05.7e8cf833b3ed657e3133.jpg",
     "static/media/zodiac-lamp.webp": "/official-site/static/media/zodiac-lamp.80f2f3dc1fdb2f53b366.webp",
     "static/media/Image_20260719_093712_342.webp": "/official-site/static/media/Image_20260719_093712_342.8bbcc062072362e9bddd.webp",
-    "static/media/brand-icon.svg": "/official-site/static/media/brand-icon.60c99dfe6f7bb026c9fda4350c104098.svg",
+    "static/media/brand-icon.svg": "/official-site/static/media/brand-icon.bed71d42d6ef2a86bd925cfab85c644b.svg",
     "index.html": "/official-site/index.html",
     "main.59b8bfc2.css.map": "/official-site/static/css/main.59b8bfc2.css.map",
-    "main.ebf5eb5f.js.map": "/official-site/static/js/main.ebf5eb5f.js.map",
+    "main.45b89610.js.map": "/official-site/static/js/main.45b89610.js.map",
     "453.e549112a.chunk.js.map": "/official-site/static/js/453.e549112a.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.59b8bfc2.css",
-    "static/js/main.ebf5eb5f.js"
+    "static/js/main.45b89610.js"
   ]
 }
