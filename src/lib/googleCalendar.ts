@@ -115,7 +115,7 @@ export const fetchMarcheEvents = async (
         timeMax: timeMax.toISOString(),
         singleEvents: 'true',
         orderBy: 'startTime',
-        maxResults: '250',
+        maxResults: '1000',
         timeZone: TIME_ZONE,
     });
     const endpoint = `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(CALENDAR_ID)}/events?${params}`;

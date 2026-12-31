@@ -94,14 +94,13 @@ function AtsukorologyPage() {
                         <FadeInSection>
                             <div className="space-y-5 md:space-y-6 leading-loose tracking-wide">
                                 <p className="text-3xl md:text-4xl lg:text-5xl text-white leading-relaxed text-balance">
-                                    あなたに専属の秘書がいて、
-                                    <br />
-                                    人生をサポートしてくれたら心強いと思いませんか？
+                                    <span className="inline-block">あなたに専属の秘書がいて、</span>
+                                    <span className="inline-block">人生をサポートしてくれたら</span>
+                                    <span className="inline-block">心強いと思いませんか？</span>
                                 </p>
                                 <p className="text-lg md:text-2xl text-slate-300 text-balance">
-                                    人生の秘書☆Atsukoは、西洋占星術とタロットをベースに、
-                                    <br />
-                                    あなたの人生をサポートいたします。
+                                    <span className="inline-block">人生の秘書☆Atsukoは、</span><span className="inline-block">西洋占星術とタロットをベースに、</span>
+                                    <span className="inline-block">あなたの人生をサポートいたします。</span>
                                 </p>
                             </div>
                         </FadeInSection>

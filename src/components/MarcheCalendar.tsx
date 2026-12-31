@@ -11,6 +11,7 @@ import {
 } from '../lib/googleCalendar';
 
 const MONTHS_AHEAD = 12;
+const MONTHS_BEHIND = 24;
 const UPCOMING_LIMIT = 4;
 const WEEKDAYS = ['日', '月', '火', '水', '木', '金', '土'];
 const CALENDAR_WEEKDAYS = [1, 2, 3, 4, 5, 6, 0];
@@ -185,7 +186,7 @@ const MarcheCalendar: React.FC = () => {
         if (!isCalendarConfigured) return;
 
         const controller = new AbortController();
-        fetchMarcheEvents(jstMidnight(baseMonth), jstMidnight(shiftMonth(baseMonth, MONTHS_AHEAD)), controller.signal)
+        fetchMarcheEvents(jstMidnight(shiftMonth(baseMonth, -MONTHS_BEHIND)), jstMidnight(shiftMonth(baseMonth, MONTHS_AHEAD)), controller.signal)
             .then((items) => {
                 setEvents(items);
                 setLoadState('ready');
@@ -217,7 +218,7 @@ const MarcheCalendar: React.FC = () => {
     if (!isCalendarConfigured && !isDemoMode) return null;
 
     const grid = buildMonthGrid(viewMonth);
-    const canGoPrev = monthKey(viewMonth) > monthKey(baseMonth);
+    const canGoPrev = monthKey(viewMonth) > monthKey(shiftMonth(baseMonth, -MONTHS_BEHIND));
     const canGoNext = monthKey(viewMonth) < monthKey(shiftMonth(baseMonth, MONTHS_AHEAD - 1));
     const listedEvents = selectedDate ? eventsByDate.get(selectedDate) ?? [] : upcomingEvents;
 
