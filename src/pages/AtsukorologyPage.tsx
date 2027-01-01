@@ -306,7 +306,7 @@ function AtsukorologyPage() {
                             </div>} title="開催方法" content={
                                 <div className='text-[15px] leading-relaxed md:text-base lg:text-lg space-y-2'>
                                     <p>Google Meetを用いてオンラインで実施します。</p>
-                                    <p>お申し込み後にオンライン会議用の<span className="whitespace-nowrap">リンク</span>をメールでお送りします。</p>
+                                    <p>お申し込み後にオンライン会議用の<span className="whitespace-nowrap">リンク</span>を<br className="md:hidden" />メールでお送りします。</p>
                                 </div>
                             } />
                         </StaggeredItem>
@@ -318,7 +318,7 @@ function AtsukorologyPage() {
                                 </div>
                             } title="開催日時" content={
                                 <div className='text-[15px] leading-relaxed md:text-base lg:text-lg space-y-2'>
-                                    <p>①「セッションを予約」ボタンから予約フォームにアクセスし、必要事項を入力して下さい。</p>
+                                    <p>①「セッションを予約」ボタンから予約フォームに<br className="md:hidden" />アクセスし、必要事項を入力して下さい。</p>
                                     <p>②セッション日時を決定します。</p>
                                     <p>③セッション前日までにお支払いをお願いします。​</p>
                                     <p>④セッション当日をお待ちください。</p>
