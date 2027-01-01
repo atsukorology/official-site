@@ -93,7 +93,7 @@ function AtsukorologyPage() {
                     <section aria-label="人生の秘書からのメッセージ" className="font-noto font-light max-w-6xl mx-auto text-center mb-16 md:mb-24">
                         <FadeInSection>
                             <div className="space-y-5 md:space-y-6 leading-loose tracking-wide">
-                                <p className="text-3xl md:text-4xl lg:text-5xl text-white leading-relaxed text-balance">
+                                <p className="text-[clamp(1.375rem,6.2vw,1.875rem)] md:text-4xl lg:text-5xl text-white leading-relaxed text-balance">
                                     <span className="inline-block">あなたに専属の秘書がいて、</span>
                                     <span className="inline-block">人生をサポートしてくれたら</span>
                                     <span className="inline-block">心強いと思いませんか？</span>
@@ -111,7 +111,7 @@ function AtsukorologyPage() {
                             <div className="max-w-4xl mx-auto text-center mb-12 md:mb-16">
                                 <p className="text-xs md:text-sm tracking-[0.35em] text-blue-300 mb-6">MY PHILOSOPHY</p>
                                 <h2 id="philosophy-heading" className="text-3xl md:text-4xl lg:text-5xl leading-relaxed tracking-widest text-white mb-8">
-                                    ずるく、あざとく、賢く生きる
+                                    ずるく、あざとく、<br className="md:hidden" />賢く生きる
                                 </h2>
                                 <div className="text-sm md:text-lg leading-loose tracking-wide text-slate-300 space-y-5 md:space-y-6">
                                     <p>
@@ -170,7 +170,7 @@ function AtsukorologyPage() {
                     <div className="text-center mb-16 flex flex-col items-center">
                         <ParallaxElement offset={-30}>
                             <TextReveal>
-                                <h1 className="font-noto text-3xl md:text-5xl lg:text-6xl font-light tracking-widest leading-relaxed text-white text-center">
+                                <h1 className="font-noto text-[clamp(1.25rem,5.6vw,1.875rem)] md:text-5xl lg:text-6xl font-light tracking-[0.06em] md:tracking-widest leading-relaxed text-white text-center">
                                     西洋占星術×タロットで
                                     <br />
                                     あなたの“見えない裏”を知る
@@ -259,7 +259,7 @@ function AtsukorologyPage() {
                             </FadeInSection>
                             <FadeInSection>
                                 <div className="py-6 text-white italic text-lg md:text-2xl lg:text-3xl">
-                                    <p>「頑張りたいけど、どうしたらいいかわからない」</p>
+                                    <p>「頑張りたいけど、<br className="md:hidden" />どうしたらいいかわからない」</p>
                                     <p>「誰かに話を聞いてほしい」</p>
                                     <p>「そっと背中を押してほしい」</p>
                                     <p>「自分の今とこれからを確認したい」</p>
@@ -287,7 +287,7 @@ function AtsukorologyPage() {
                     <div className="text-center mb-16 flex flex-col items-center">
                         <ParallaxElement offset={-20}>
                             <TextReveal>
-                                <h1 className="font-noto text-4xl md:text-6xl lg:text-7xl font-light tracking-[0.2em] text-slate-800 text-center">
+                                <h1 className="font-noto text-[clamp(1.75rem,8vw,2.25rem)] md:text-6xl lg:text-7xl font-light tracking-[0.12em] md:tracking-[0.2em] text-slate-800 text-center">
                                     Private Session
                                 </h1>
                             </TextReveal>
