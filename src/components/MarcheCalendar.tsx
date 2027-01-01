@@ -234,7 +234,7 @@ const MarcheCalendar: React.FC = () => {
     return (
         <section id="schedule" className="scroll-mt-24">
             <div className="text-center mb-10 md:mb-14">
-                <p className="text-xs md:text-sm tracking-[0.5em] text-blue-200/70 pl-[0.5em]">SCHEDULE</p>
+                <p className="text-base md:text-sm tracking-[0.35em] md:tracking-[0.5em] text-blue-200/70 pl-[0.35em] md:pl-[0.5em]">SCHEDULE</p>
                 <h2 className="font-noto mt-4 text-2xl md:text-4xl font-light tracking-[0.3em] text-white pl-[0.3em]">
                     マルシェ出店予定
                 </h2>
