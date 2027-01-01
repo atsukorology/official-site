@@ -38,8 +38,8 @@ const InfoPanel: React.FC<InfoPanelProps> = ({
             <div className={`flex items-start justify-between pb-4 rounded-md bg-${backgroundColor}`}>
                 {/* テキストコンテンツ */}
                 <div className="flex-grow min-w-0 w-full pt-2">
-                    {/* コンテンツ（スマホでは右端まで文字が入るよう両端揃えにし、行の均しを止める） */}
-                    <div className={`font-light leading-relaxed w-full text-justify [text-justify:inter-character] [&_p]:[text-wrap:wrap] md:text-left md:[text-justify:auto] md:[&_p]:[text-wrap:pretty] ${isDark ? "text-slate-300" : "text-slate-600"}`}>
+                    {/* コンテンツ（スマホでは文字間が開きすぎないよう自然な左寄せにする） */}
+                    <div className={`font-light leading-relaxed w-full text-left [&_p]:[text-wrap:wrap] md:[&_p]:[text-wrap:pretty] ${isDark ? "text-slate-300" : "text-slate-600"}`}>
                         {content}
                     </div>
                 </div>
