@@ -131,9 +131,9 @@ function AtsukorologyPage() {
                         <StaggeredList className="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
                             {PHILOSOPHY_STEPS.map((step) => (
                                 <StaggeredItem key={step.number} className="h-full">
-                                    <div className="h-full rounded-2xl border border-blue-200/20 bg-slate-900/60 px-6 py-8 lg:px-8 lg:py-10 shadow-xl shadow-slate-950/20">
+                                    <div className="h-full rounded-2xl border border-blue-200/20 bg-slate-900/60 px-6 py-8 lg:px-8 lg:py-10 shadow-xl shadow-slate-950/20 text-center md:text-left">
                                         <h3 className="text-2xl lg:text-3xl tracking-widest text-white mb-6">{step.title}</h3>
-                                        <div className="w-12 h-px bg-blue-300/50 mb-6" aria-hidden="true" />
+                                        <div className="w-12 h-px bg-blue-300/50 mb-6 mx-auto md:mx-0" aria-hidden="true" />
                                         <p className="text-base lg:text-lg leading-relaxed text-slate-100 mb-5">{step.lead}</p>
                                         <p className="text-sm lg:text-base leading-loose tracking-wide text-slate-300">{step.description}</p>
                                     </div>
@@ -179,7 +179,7 @@ function AtsukorologyPage() {
                         </ParallaxElement>
                     </div>
 
-                    <div className="font-noto font-light text-sm md:text-lg lg:text-xl space-y-8 leading-loose tracking-wide text-slate-300 max-w-4xl mx-auto">
+                    <div className="font-noto font-light text-sm md:text-lg lg:text-xl space-y-8 leading-loose tracking-wide text-slate-300 max-w-4xl mx-auto text-center md:text-left">
                         <FadeInSection>
                             <p><span className="text-white font-light text-lg md:text-2xl lg:text-3xl">西洋占星術</span>は、4000年以上の歴史を持つ天文学と統計学に基づくビッグデータです。ホロスコープという天体の配置図を用いて、そこから読み取れるあなただけの情報をお伝えします。</p>
                         </FadeInSection>
@@ -343,7 +343,7 @@ function AtsukorologyPage() {
                     </StaggeredList>
 
                     <Modal isOpen={isCancelPolicyModalOpen} onClose={handleCloseCancelPolicy}>
-                        <div className="text-slate-200">
+                        <div className="text-slate-200 text-center md:text-left">
                             <h2 className="text-xl md:text-3xl lg:text-4xl font-medium mb-4 text-white">キャンセルポリシー</h2>
                             <div className="space-y-4 text-sm md:text-lg lg:text-xl text-slate-300 leading-relaxed">
                                 <p>※入金後の返金はできません。</p>

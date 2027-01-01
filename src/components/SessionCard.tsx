@@ -24,7 +24,7 @@ const SessionCard: React.FC<SessionCardProps> = ({
                 ${isDark
                     ? "bg-slate-900/60 backdrop-blur-md border-slate-700/50 shadow-2xl hover:shadow-blue-900/20 text-slate-300"
                     : "bg-white border-slate-200 shadow-lg hover:shadow-xl text-slate-600"}
-                border rounded-2xl p-8 transition-all duration-500 relative group
+                border rounded-2xl px-5 py-8 md:p-8 transition-all duration-500 relative group
             `}
         >
             <div>
@@ -35,7 +35,7 @@ const SessionCard: React.FC<SessionCardProps> = ({
                 <p className={`text-center mt-3 md:text-xl lg:text-2xl font-light tracking-widest ${isDark ? "text-blue-200/80" : "text-blue-500"}`}>{subtitle}</p>
 
                 {/* コンテンツ */}
-                <div className={`mt-8 leading-relaxed ${isDark ? "text-slate-300" : "text-slate-600"}`}>
+                <div className={`mt-8 leading-relaxed text-justify md:text-left ${isDark ? "text-slate-300" : "text-slate-600"}`}>
                     {content}
                 </div>
             </div>
