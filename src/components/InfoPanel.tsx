@@ -38,7 +38,7 @@ const InfoPanel: React.FC<InfoPanelProps> = ({
                 {/* テキストコンテンツ */}
                 <div className="flex-grow pt-2">
                     {/* コンテンツ */}
-                    <div className={`font-light leading-relaxed ${isDark ? "text-slate-300" : "text-slate-600"}`}>
+                    <div className={`font-light leading-relaxed text-justify md:text-left ${isDark ? "text-slate-300" : "text-slate-600"}`}>
                         {content}
                     </div>
                 </div>

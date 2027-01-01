@@ -282,7 +282,7 @@ function AtsukorologyPage() {
 
             <div id="reservation" className="scroll-mt-24 flex justify-center bg-white text-slate-800 py-20 relative overflow-hidden">
 
-                <div className="max-w-6xl w-full px-6 relative z-10">
+                <div className="max-w-6xl w-full px-4 md:px-6 relative z-10">
 
                     <div className="text-center mb-16 flex flex-col items-center">
                         <ParallaxElement offset={-20}>
@@ -306,7 +306,7 @@ function AtsukorologyPage() {
                             </div>} title="開催方法" content={
                                 <div className='text-[15px] leading-relaxed md:text-base lg:text-lg space-y-2'>
                                     <p>Google Meetを用いてオンラインで実施します。</p>
-                                    <p>お申し込み後にオンライン会議用のリンクをメールでお送りします。</p>
+                                    <p>お申し込み後にオンライン会議用の<span className="whitespace-nowrap">リンク</span>をメールでお送りします。</p>
                                 </div>
                             } />
                         </StaggeredItem>
