@@ -109,13 +109,13 @@ function AtsukorologyPage() {
                     <section aria-labelledby="philosophy-heading" className="font-noto font-light">
                         <FadeInSection>
                             <div className="max-w-4xl mx-auto text-center mb-12 md:mb-16">
-                                <p className="text-xs md:text-sm tracking-[0.35em] text-blue-300 mb-6">MY PHILOSOPHY</p>
+                                <p className="text-base md:text-sm tracking-[0.35em] text-blue-300 mb-6">MY PHILOSOPHY</p>
                                 <h2 id="philosophy-heading" className="text-3xl md:text-4xl lg:text-5xl leading-relaxed tracking-widest text-white mb-8">
                                     ずるく、あざとく、<br className="md:hidden" />賢く生きる
                                 </h2>
                                 <div className="text-sm md:text-lg leading-loose tracking-wide text-slate-300 space-y-5 md:space-y-6">
                                     <p>
-                                        遠慮を手放して、自分の人生を自分で動かせるようになれば、
+                                        遠慮を手放して、<br className="md:hidden" />自分の人生を自分で動かせるようになれば、
                                         <br />
                                         人生はもっと自由に、もっとおもしろくなります。
                                     </p>
@@ -179,7 +179,7 @@ function AtsukorologyPage() {
                         </ParallaxElement>
                     </div>
 
-                    <div className="font-noto font-light text-sm md:text-lg lg:text-xl space-y-8 leading-loose tracking-wide text-slate-300 max-w-4xl mx-auto text-center md:text-left">
+                    <div className="font-noto font-light text-sm md:text-lg lg:text-xl space-y-8 leading-loose tracking-wide text-slate-300 max-w-4xl mx-auto text-justify md:text-left">
                         <FadeInSection>
                             <p><span className="text-white font-light text-lg md:text-2xl lg:text-3xl">西洋占星術</span>は、4000年以上の歴史を持つ天文学と統計学に基づくビッグデータです。ホロスコープという天体の配置図を用いて、そこから読み取れるあなただけの情報をお伝えします。</p>
                         </FadeInSection>
@@ -246,7 +246,7 @@ function AtsukorologyPage() {
                             </ParallaxElement>
                         </div>
 
-                        <div className="font-noto font-light text-sm md:text-lg lg:text-xl leading-loose tracking-wide text-slate-300 max-w-3xl mx-auto text-center space-y-6">
+                        <div className="font-noto font-light text-sm md:text-lg lg:text-xl leading-loose tracking-wide text-slate-300 max-w-3xl mx-auto text-justify md:text-center space-y-6">
                             <FadeInSection>
                                 <p>
                                     元銀行員として、多くのお客様の声に耳を傾け、資産やライフプランの相談を承ってきました。今は大学の秘書として、教授のサポートとたくさんの学生さんの成長を側で見守っています。その経験から、今度はあなたの'人生の秘書'として、占いでそっと あなたに寄り添い、心が軽くなるようなメッセージをお届けしたいと思っています。
@@ -258,7 +258,7 @@ function AtsukorologyPage() {
                                 </p>
                             </FadeInSection>
                             <FadeInSection>
-                                <div className="py-6 text-white italic text-lg md:text-2xl lg:text-3xl">
+                                <div className="py-6 text-white italic text-lg md:text-2xl lg:text-3xl text-center">
                                     <p>「頑張りたいけど、<br className="md:hidden" />どうしたらいいかわからない」</p>
                                     <p>「誰かに話を聞いてほしい」</p>
                                     <p>「そっと背中を押してほしい」</p>
@@ -293,8 +293,8 @@ function AtsukorologyPage() {
                             </TextReveal>
                         </ParallaxElement>
                         <FadeInSection delay={0.3}>
-                            <p className="font-noto font-light text-lg md:text-2xl lg:text-3xl tracking-widest mt-8 text-slate-800">
-                                ホロスコープを用いた<br className="md:hidden" />プライベートセッションを<br />オンラインで実施します。
+                            <p className="font-noto font-light text-base md:text-2xl lg:text-3xl tracking-[0.08em] md:tracking-widest mt-8 text-slate-800">
+                                ホロスコープを用いた<br className="md:hidden" /><span className="whitespace-nowrap">プライベートセッションを</span><br />オンラインで実施します。
                             </p>
                         </FadeInSection>
                     </div>
@@ -304,7 +304,7 @@ function AtsukorologyPage() {
                             <InfoPanel variant="light" icon={<div style={{ width: '3em' }}>
                                 <PopMeetingIcon fill="#475569" />
                             </div>} title="開催方法" content={
-                                <div className='text-xs md:text-base lg:text-lg space-y-2'>
+                                <div className='text-[15px] leading-relaxed md:text-base lg:text-lg space-y-2'>
                                     <p>Google Meetを用いてオンラインで実施します。</p>
                                     <p>お申し込み後にオンライン会議用のリンクをメールでお送りします。</p>
                                 </div>
@@ -317,7 +317,7 @@ function AtsukorologyPage() {
                                     <PopCalendarIcon fill="#475569" />
                                 </div>
                             } title="開催日時" content={
-                                <div className='text-xs md:text-base lg:text-lg space-y-2'>
+                                <div className='text-[15px] leading-relaxed md:text-base lg:text-lg space-y-2'>
                                     <p>①「セッションを予約」ボタンから予約フォームにアクセスし、必要事項を入力して下さい。</p>
                                     <p>②セッション日時を決定します。</p>
                                     <p>③セッション前日までにお支払いをお願いします。​</p>
@@ -330,7 +330,7 @@ function AtsukorologyPage() {
                             <InfoPanel variant="light" icon={<div style={{ width: '3em' }}>
                                 <PopCurrencyIcon fill="#475569" />
                             </div>} title="お支払い方法" content={
-                                <div className='text-xs md:text-base lg:text-lg space-y-2'>
+                                <div className='text-[15px] leading-relaxed md:text-base lg:text-lg space-y-2'>
                                     <p>銀行振込</p>
                                     <p>セッション前日までにお支払いをお願いいたします。</p>
                                     <p className="text-slate-500 text-xs md:text-sm lg:text-base">※振込に係る手数料はお客さまご負担となります。</p>
