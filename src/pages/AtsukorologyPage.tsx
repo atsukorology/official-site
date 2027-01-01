@@ -282,7 +282,7 @@ function AtsukorologyPage() {
 
             <div id="reservation" className="scroll-mt-24 flex justify-center bg-white text-slate-800 py-20 relative overflow-hidden">
 
-                <div className="max-w-6xl w-full px-4 md:px-6 relative z-10">
+                <div className="max-w-6xl w-full px-3 md:px-6 relative z-10">
 
                     <div className="text-center mb-16 flex flex-col items-center">
                         <ParallaxElement offset={-20}>
