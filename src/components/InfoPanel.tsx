@@ -27,8 +27,13 @@ const InfoPanel: React.FC<InfoPanelProps> = ({
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
         >
-            {/* タイトル */}
-            <h2 className={`text-lg md:text-2xl lg:text-3xl font-semibold mb-3 pt-2 tracking-wider border-b pb-2 inline-block ${isDark ? "text-blue-200 border-slate-700" : "text-blue-600 border-slate-300"}`}>{title}</h2>
+            {/* タイトル（スマホではアイコンを見出しの横に置き、本文を全幅にする） */}
+            <div className="flex items-center gap-3 md:block">
+                <h2 className={`text-lg md:text-2xl lg:text-3xl font-semibold mb-3 pt-2 tracking-wider border-b pb-2 inline-block ${isDark ? "text-blue-200 border-slate-700" : "text-blue-600 border-slate-300"}`}>{title}</h2>
+                <div className="md:hidden flex-shrink-0 opacity-80">
+                    {icon}
+                </div>
+            </div>
             <div className={`flex items-start justify-between pb-4 rounded-md bg-${backgroundColor}`}>
                 {/* テキストコンテンツ */}
                 <div className="flex-grow pt-2">
@@ -38,8 +43,8 @@ const InfoPanel: React.FC<InfoPanelProps> = ({
                     </div>
                 </div>
 
-                {/* アイコン */}
-                <div className="ml-8 flex-shrink-0 opacity-80">
+                {/* アイコン（PCのみ本文の右側） */}
+                <div className="hidden md:block ml-8 flex-shrink-0 opacity-80">
                     {icon}
                 </div>
             </div>
